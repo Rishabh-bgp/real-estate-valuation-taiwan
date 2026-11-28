@@ -136,6 +136,7 @@ Returns `price_per_ping_10k_twd`, `quantile_range_5_95`, `price_per_m2_twd` and 
 | [docs/faq.md](docs/faq.md) | FAQ and limitations |
 
 ## 📝 Citation of the data
+
 Yeh, I-C. & Hsu, T-K. (2018). Building real estate valuation models with comparative approach through case-based
 reasoning. *Applied Soft Computing*, 65, 260–271. Dataset: UCI Machine Learning Repository, doi:10.24432/C5J30W (CC BY 4.0).
 
@@ -151,6 +152,8 @@ Three capstone projects from my training with KF Property Network Pte Ltd (KFPN)
 | I | [real-estate-valuation-taiwan](https://github.com/Rishabh-bgp/real-estate-valuation-taiwan) | Xindian, New Taipei: 414 sales, 2012–13 | [▶ open](https://rishabh-bgp.github.io/real-estate-valuation-taiwan/) | R² 0.715, RMSE 7.136, MAE 4.551 (10k TWD per ping) |
 | II | [boston-house-price-prediction](https://github.com/Rishabh-bgp/boston-house-price-prediction) | Boston: 506 census tracts, 1970 (race feature B excluded) | [▶ open](https://rishabh-bgp.github.io/boston-house-price-prediction/) | R² 0.877, RMSE 3.157, MAE 2.119 ($1000s) |
 | III | [california-house-price-prediction](https://github.com/Rishabh-bgp/california-house-price-prediction) | California: 20,640 block groups, 1990 census | [▶ open](https://rishabh-bgp.github.io/california-house-price-prediction/) | R² 0.840, RMSE 0.461, MAE 0.291 ($100k) |
+
+**Author · Scholar Profile:** [Rishabh Aryan](https://rishabh-bgp.github.io/scholar-profile/)
 
 ## 🔗 Other repositories by Rishabh Aryan
 
